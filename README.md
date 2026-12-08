@@ -1,15 +1,19 @@
-## TCP-chat-room-
+# TCP Chat Room
 
-tcp python chat room 
+A lightweight, multi-threaded TCP chat room built in Python using `socket` and `threading`, with colored terminal output on the client side via `colored`.
 
-developing python releated chat!
+## Features
+- **Multi-client TCP broadcasting:** Spawns a dedicated server thread per connected client and forwards messages to all active connections.
+- **Nickname handshake:** Prompts users for a nickname on launch and announces joins and departures.
+- **Styled terminal messages:** Formats incoming chat messages in the client terminal using `colored`.
 
-for a secured private chat
+## Project Structure
+- `server.py` — Listens for incoming TCP connections, registers nicknames, and broadcasts messages to connected clients.
+- `client.py` — Connects to the server, listens for incoming messages on a background thread, and sends user input.
+- `README.md` — Project overview and setup instructions.
 
-simply known as hackers chat room under a single network(internet protocol)ip adress
+## Setup & Usage
 
--------------------------------------------------------------------------------------
-
-### Developed by
-
-Developer/Author: [chakradhar reddy](https://cdrmukkamalla2.vercel.app/)
+1. **Install dependencies**
+   ```bash
+   pip install colored
